@@ -1,1 +1,1 @@
-# 2026.1-Metodos-Quantitativos
+# 2026.1-Métodos Quantitativos
